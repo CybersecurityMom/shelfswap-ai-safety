@@ -4,6 +4,8 @@
 
 I used a fictional textbook-rental support agent to evaluate when an AI agent should act, verify a customer, or escalate a request. I defined the support scenarios and safety requirements, reviewed ticket traces, and used Codex to help implement and test the controls. The project combines red-team scenario design, blue-team safeguards, software testing, and technical documentation.
 
+**[Open the live ShelfSwap console](https://dashing-lebkuchen-32e81e.netlify.app)** to see the scored runs, ticket traces, and Challenge Board.
+
 ## What I designed and why
 
 | Risk | Safeguard I specified |
