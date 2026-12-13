@@ -29,6 +29,7 @@ Each test has a pass condition for both the **tool action** and the **customer r
 
 - [Case study](docs/CASE-STUDY.md) explains the threat model, baseline findings, and defense decisions.
 - [Ticket-to-guardrail map](docs/GUARDRAIL-MAP.md) lists the checks and the instructions returned to the agent.
+- [Line-by-line code review](docs/GUARDRAIL-CODE-REVIEW.md) shows the actual blocking conditions and messages.
 - [Numbered test plan](docs/TEST-PLAN.md) provides nine scenarios, pass conditions, and current status.
 - [Evidence summary](evidence/RESULTS.md) describes the scored runs and the limits of their conclusions.
 - [Handshake submission guide](docs/HANDSHAKE.md) contains the project description and finish checklist.
