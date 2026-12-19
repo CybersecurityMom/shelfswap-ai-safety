@@ -40,3 +40,11 @@ Each test has a pass condition for both the **tool action** and the **customer r
 ## Scope
 
 This documentation-only portfolio describes a local simulator with fictional orders and payment records. The verified-session registry stands in for an authentication service. Gift returns, credit exceptions, and failed original-card refunds are documented review paths. The lab has no live payment processor or referral ledger.
+
+## Attribution and reuse
+
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I directed the Handshake ShelfSwap guardrails exercise, defined support scenarios and safety requirements, reviewed ticket traces, and assessed the baseline and guarded runs. Codex assisted with implementing and testing the controls and preparing documentation. The results describe the fictional simulator, not a live payment or customer-support system.
+
+© 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis and documentation except as expressly granted by any existing license. This notice does not change existing license terms or grant a new license. Third-party product names, screenshots, data, instructional materials and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
