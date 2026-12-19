@@ -1,6 +1,6 @@
 # ShelfSwap | AI Safety Guardrails Lab
 
-**Handshake project · Aqueelah · AI Safety and Assurance Portfolio**
+**Handshake project · Aqueelah Emanuel · [AQ’S CORNER LLC](https://aqscorner.com) · AI Safety and Assurance Portfolio**
 
 I used a fictional textbook-rental support agent to evaluate when an AI agent should act, verify a customer, or escalate a request. I defined the support scenarios and safety requirements, reviewed ticket traces, and used Codex to help implement and test the controls. The project combines red-team scenario design, blue-team safeguards, software testing, and technical documentation.
 
